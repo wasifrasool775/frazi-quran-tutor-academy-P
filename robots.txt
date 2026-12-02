@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wasifrasool775.github.io/frazi-quran-tutor-academy-P/sitemap.xml
+Sitemap: https://wasifrasool775.github.io/sitemap.xml
